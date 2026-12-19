@@ -1,0 +1,129 @@
+EXPERIMENT 1: LINUX COMMANDS AND FILE SYSTEM NAVIGATION
+
+TASK 1: BASIC LINUX COMMANDS
+
+1. man
+   man ls
+
+2. pwd
+   pwd
+
+3. ls
+   ls
+
+4. cd
+   cd TestFolder
+   cd ..
+
+5. mkdir
+   mkdir TestFolder
+
+6. rmdir
+   rmdir TestFolder
+
+7. touch
+   touch file1.txt
+
+8. cp
+   cp file1.txt file2.txt
+
+9. mv
+   mv file2.txt renamed.txt
+
+10. rm
+    rm renamed.txt
+
+11. cat
+    cat file1.txt
+
+12. more
+    more file1.txt
+
+13. head
+    head file1.txt
+    head -n 3 file1.txt
+
+14. tail
+    tail file1.txt
+    tail -n 3 file1.txt
+
+
+TASK 2: MISCELLANEOUS LINUX COMMANDS
+
+1. date
+   date
+
+2. cal
+   cal
+   cal 11 2026
+   cal 2026
+
+3. who
+   who
+   who -H
+   who -q
+   who -b
+
+4. whoami
+   whoami
+
+5. echo
+   echo "Hello Students"
+
+6. clear
+   clear
+
+7. history
+   history
+   history 5
+   history 10
+
+8. wc
+   wc file1.txt
+   wc -l file1.txt
+   wc -w file1.txt
+   wc -c file1.txt
+   wc -m file1.txt
+   wc -L file1.txt
+
+9. sort
+   sort fruits.txt
+   sort -r fruits.txt
+   sort -u fruits.txt
+   sort -f fruits.txt
+
+10. grep
+    grep "CSE" students.txt
+    grep -i "cse" students.txt
+    grep -n "CSE" students.txt
+    grep -c "CSE" students.txt
+    grep -v "CSE" students.txt
+    grep -w "CSE" students.txt
+    grep -o "CSE" students.txt
+
+11. find
+    find . -name "file1.txt"
+    find . -name "*.txt"
+    find . -type f
+    find . -type d
+    find . -iname "FILE1.TXT"
+    find ~ -name "*.txt"
+    find . -type f -size +1M
+    find . -type f -empty
+
+
+OUTPUT REDIRECTION
+
+date > output.txt
+whoami >> output.txt
+pwd >> output.txt
+cat output.txt
+
+
+PIPES
+
+ls | wc -l
+cat fruits.txt | sort
+cat students.txt | grep "CSE"
+grep "CSE" students.txt | wc -l
+cat fruits.txt | sort -u | head -n 3
